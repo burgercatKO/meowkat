@@ -1,0 +1,9 @@
+PNGtuber Studio - APK (Android) con GitHub
+
+Sube TODO al repositorio: la carpeta www, la carpeta android-extra, package.json,
+capacitor.config.json y LEEME.txt. Despues crea (con "Add file > Create new file")
+el archivo  .github/workflows/build-apk.yml  pegando el contenido de ese archivo.
+Luego: Actions > Crear APK > Run workflow, y descarga el APK en "Artifacts".
+
+El video exportado se guarda solo en la galeria (carpeta Movies/PNGtuber).
+Requiere Android 10 o superior.
